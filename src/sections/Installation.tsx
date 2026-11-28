@@ -40,7 +40,7 @@ export default function Installation() {
           <SectionHead overline="03 — 安装" title="安装 Material UI" caption="一条命令，零配置启动。支持 Bun 首选，兼容 npm / yarn / pnpm。" />
           <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', mt: 2 }}>
             <Box sx={{ px: 1.25, py: 0.5, borderRadius: 999, bgcolor: 'secondary.main', color: '#fff', fontSize: 11, fontWeight: 700, letterSpacing: '0.06em' }}>BUN 首选</Box>
-            <Box sx={{ px: 1.25, py: 0.5, borderRadius: 999, border: '1px solid', borderColor: 'divider', fontFamily: '"JetBrains Mono", monospace', fontSize: 11 }}>v9.4.0</Box>
+            <Box sx={{ px: 1.25, py: 0.5, borderRadius: 999, border: '1px solid', borderColor: 'divider', fontFamily: '"JetBrains Mono", monospace', fontSize: 11 }}>v9.6.0</Box>
           </Box>
         </Box>
 

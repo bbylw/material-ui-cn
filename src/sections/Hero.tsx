@@ -44,7 +44,7 @@ function Showcase() {
             LIVE PREVIEW
           </Typography>
         </Box>
-        <Chip label="v9.4.0" size="small" sx={{ height: 22, fontSize: 11, fontWeight: 600, bgcolor: 'secondary.main', color: '#fff' }} />
+        <Chip label="v9.6.0" size="small" sx={{ height: 22, fontSize: 11, fontWeight: 600, bgcolor: 'secondary.main', color: '#fff' }} />
       </Box>
 
       <Stack spacing={2.5}>
@@ -162,7 +162,7 @@ export default function Hero() {
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
             <Box sx={{ width: 32, height: 1, bgcolor: 'secondary.main' }} />
             <Typography sx={{ fontFamily: '"JetBrains Mono", monospace', fontSize: 11, letterSpacing: '0.12em', color: 'secondary.main', fontWeight: 600 }}>
-              MATERIAL UI · V9.4.0
+              MATERIAL UI · V9.6.0
             </Typography>
           </Box>
           <Box sx={{ display: { xs: 'none', sm: 'inline-flex' }, alignItems: 'center', gap: 1, px: 1.25, py: 0.4, borderRadius: 999, bgcolor: 'primary.main', color: 'primary.contrastText', fontSize: 11, fontWeight: 600 }}>

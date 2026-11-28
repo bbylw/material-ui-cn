@@ -117,7 +117,7 @@ export default function Faq() {
               }}
             >
               <Box sx={{ position: 'absolute', width: 160, height: 160, right: -40, top: -40, borderRadius: '50%', background: 'radial-gradient(circle, rgba(217,119,87,0.28) 0%, transparent 70%)' }} />
-              <Typography sx={{ fontWeight: 700, fontSize: 14, position: 'relative' }}>版本 v9.4.0</Typography>
+              <Typography sx={{ fontWeight: 700, fontSize: 14, position: 'relative' }}>版本 v9.6.0</Typography>
               <Typography sx={{ fontSize: 12.5, opacity: 0.88, mt: 0.75, lineHeight: 1.6, position: 'relative' }}>
                 查看{' '}
                 <Box component="a" href="https://github.com/mui/material-ui/releases" target="_blank" rel="noopener" sx={{ color: '#fff', textDecoration: 'underline', textUnderlineOffset: 3 }}>

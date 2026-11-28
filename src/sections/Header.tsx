@@ -81,7 +81,7 @@ function Logo() {
             lineHeight: 1,
           }}
         >
-          中文文档 · v9.4.0
+          中文文档 · v9.6.0
         </Typography>
       </Box>
     </Box>

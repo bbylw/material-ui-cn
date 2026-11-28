@@ -9,6 +9,8 @@ import XIcon from '@mui/icons-material/X'
 import YouTubeIcon from '@mui/icons-material/YouTube'
 import RssFeedIcon from '@mui/icons-material/RssFeed'
 
+const CURRENT_YEAR = new Date().getFullYear()
+
 const footerLinks = [
   { label: '博客', href: 'https://mui.com/blog/' },
   { label: '模板商店', href: 'https://mui.com/store/' },
@@ -26,7 +28,7 @@ export default function Footer() {
               <Box sx={{ width: 32, height: 32, borderRadius: '10px', bgcolor: '#fff', color: 'primary.main', display: 'grid', placeItems: 'center', fontWeight: 800, fontFamily: '"Space Grotesk", sans-serif' }}>M</Box>
               <Box>
                 <Typography sx={{ fontFamily: '"Space Grotesk", sans-serif', fontWeight: 700, fontSize: 14, lineHeight: 1 }}>Material UI 中文站</Typography>
-                <Typography sx={{ fontFamily: '"JetBrains Mono", monospace', fontSize: 10, opacity: 0.6, letterSpacing: '0.08em' }}>EDITORIAL · v9.4.0</Typography>
+                <Typography sx={{ fontFamily: '"JetBrains Mono", monospace', fontSize: 10, opacity: 0.6, letterSpacing: '0.08em' }}>EDITORIAL · v9.6.0</Typography>
               </Box>
             </Box>
             <Typography sx={{ fontSize: 13, lineHeight: 1.7, opacity: 0.78, maxWidth: 420 }}>
@@ -38,7 +40,7 @@ export default function Footer() {
             </Typography>
             <Box sx={{ display: 'flex', gap: 1, mt: 2.5, flexWrap: 'wrap' }}>
               <Box sx={{ px: 1.25, py: 0.4, borderRadius: 999, border: '1px solid rgba(255,255,255,0.18)', fontFamily: '"JetBrains Mono", monospace', fontSize: 11 }}>Bun · Vite · React 19</Box>
-              <Box sx={{ px: 1.25, py: 0.4, borderRadius: 999, bgcolor: 'secondary.main', color: '#fff', fontSize: 11, fontWeight: 700 }}>© {new Date().getFullYear()}</Box>
+              <Box sx={{ px: 1.25, py: 0.4, borderRadius: 999, bgcolor: 'secondary.main', color: '#fff', fontSize: 11, fontWeight: 700 }}>© {CURRENT_YEAR}</Box>
             </Box>
           </Box>
 
