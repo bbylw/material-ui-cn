@@ -17,16 +17,17 @@ const faqs = [
   { q: 'Material UI 与 MUI 的关系？', a: 'MUI 是品牌，Material UI 是其开源 React 组件库；另有 MUI X（Data Grid / Date Picker）、Toolpad 等产品，统一在 mui.com。' },
   { q: '支持哪些 React 版本？', a: 'peerDependencies 为 ^17 || ^18 || ^19。React 18 及以下需固定 react-is 到对应版本，避免 prop-type 校验报错。' },
   { q: '默认样式引擎是什么？能否用 Tailwind / styled-components？', a: '默认 Emotion。可用 styled-components（@mui/styled-engine-sc）或与 Tailwind 共存（见 Vite + Tailwind 示例）。SSR 强烈建议 Emotion。' },
-  { q: '如何自定义主题与组件样式？', a: 'createTheme + ThemeProvider 定义调色/排版/阴影；组件层可用 sx、styled()、theme overrides 或 CSS variables。' },
+  { q: '如何自定义主题与组件样式？', a: 'createTheme + ThemeProvider 定义调色/排版/阴影；组件层可用 sx、styled()、theme overrides 或 CSS variables。v9.6 起还提供 focusVisible.insetOverrides、enhanceHighContrast 与实验性 unstable_enhanceDensity 密度增强 API。' },
+  { q: '如何让 AI 编程助手准确使用 Material UI？', a: '@mui/material@9.5+ 已在 npm 包内附带官方 Markdown 文档（node_modules/@mui/material/docs/），同时可通过 npx -y @mui/mcp@latest 接入官方 MCP Server。' },
   { q: '有无 Figma 设计资源？', a: '有。官方提供 Material UI for Figma 社区文件，Duplicated 即可获得全部组件与令牌。' },
   { q: '如何提问与反馈？', a: '先查文档与 GitHub Discussions；Bug 提 Issue 并附最小复现；亦可在 Stack Overflow（material-ui 标签）求助。' },
 ]
 
 const platforms = [
-  { k: '浏览器', v: '最新两版 Chrome / Firefox / Safari / Edge；移动端 iOS Safari / Chrome' },
-  { k: '无障碍', v: '遵循 WAI-ARIA，键盘可达，支持高对比与屏幕阅读器' },
-  { k: '国际化', v: '内置 40+ 语言包，支持 RTL 布局' },
-  { k: 'SSR', v: '支持 Next.js / Remix / Gatsby，需注意 Emotion 缓存注水' },
+  { k: '浏览器', v: 'Edge ≥ 121 / Firefox ≥ 121 / Chrome ≥ 117 / Safari (macOS & iOS) ≥ 17.0' },
+  { k: '环境要求', v: 'React ^17 / ^18 / ^19 · TypeScript 5+ · Node.js ≥ 14 · webpack 5+' },
+  { k: '无障碍', v: '遵循 WCAG 2.2 与 WAI-ARIA，内置 focusVisible 焦点环与自动化 axe 合规报告' },
+  { k: '国际化', v: '内置 58 种语言包（v9.6 新增乌兹别克语 uz-UZ），完整支持 RTL 布局' },
 ]
 
 export default function Faq() {
@@ -36,7 +37,7 @@ export default function Faq() {
     <Box id="faq" sx={{ bgcolor: 'background.paper', borderTop: '1px solid', borderColor: 'divider', position: 'relative' }}>
       <Box sx={{ position: 'absolute', top: 0, left: 0, right: 0, height: 1, background: 'linear-gradient(90deg, transparent, var(--mui-palette-divider), transparent)' }} />
       <Container sx={{ maxWidth: 1400, py: { xs: 7, md: 10 } }}>
-        <SectionHead overline="08 — 常见问题" title="FAQ 与支持" caption="找不到答案？去官方文档或 GitHub 提问。" />
+        <SectionHead overline="09 — 常见问题" title="FAQ 与支持" caption="找不到答案？去官方文档或 GitHub 提问。" />
 
         <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', lg: '7.5fr 4.5fr' }, gap: 4, alignItems: 'start' }}>
           <Box
@@ -121,11 +122,11 @@ export default function Faq() {
               <Typography sx={{ fontSize: 12.5, opacity: 0.88, mt: 0.75, lineHeight: 1.6, position: 'relative' }}>
                 查看{' '}
                 <Box component="a" href="https://github.com/mui/material-ui/releases" target="_blank" rel="noopener" sx={{ color: '#fff', textDecoration: 'underline', textUnderlineOffset: 3 }}>
-                  发布日志
+                  发布日志（v9.6.0）
                 </Box>{' '}
                 与{' '}
-                <Box component="a" href="https://mui.com/material-ui/migration/migration-v5/" target="_blank" rel="noopener" sx={{ color: '#fff', textDecoration: 'underline', textUnderlineOffset: 3 }}>
-                  迁移指南
+                <Box component="a" href="https://mui.com/material-ui/migration/upgrade-to-v9/" target="_blank" rel="noopener" sx={{ color: '#fff', textDecoration: 'underline', textUnderlineOffset: 3 }}>
+                  v9 迁移指南
                 </Box>
                 。
               </Typography>

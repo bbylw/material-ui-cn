@@ -13,6 +13,7 @@ import GridViewIcon from '@mui/icons-material/GridView'
 import BrushIcon from '@mui/icons-material/Brush'
 import AutoAwesomeMosaicIcon from '@mui/icons-material/AutoAwesomeMosaic'
 import DesignServicesIcon from '@mui/icons-material/DesignServices'
+import SmartToyIcon from '@mui/icons-material/SmartToy'
 import { SectionHead } from './Intro'
 import { motion } from 'framer-motion'
 
@@ -24,6 +25,7 @@ const resources = [
   { icon: <BrushIcon sx={{ fontSize: 18 }} />, title: '自定义', body: 'Theme、sx、styled 多层定制。', href: '#installation' },
   { icon: <AutoAwesomeMosaicIcon sx={{ fontSize: 18 }} />, title: '模板', body: '仪表盘、营销页、结账流程等。', href: '#templates' },
   { icon: <DesignServicesIcon sx={{ fontSize: 18 }} />, title: '设计资源', body: 'Figma 社区文件一键 Duplicated。', href: 'https://www.figma.com/community/file/912837788133317724/material-ui-for-figma-and-mui-x' },
+  { icon: <SmartToyIcon sx={{ fontSize: 18 }} />, title: 'AI 与 MCP', body: '接入 @mui/mcp 与包内 Markdown 文档。', href: 'https://mui.com/material-ui/getting-started/mcp/' },
 ]
 
 export default function StartNow() {
@@ -49,7 +51,7 @@ export default function StartNow() {
           transition={{ duration: 0.5 }}
           sx={{ position: { lg: 'sticky' }, top: { lg: 96 } }}
         >
-          <SectionHead overline="09 — 立即开始" title="即刻启程" caption="从一条命令到第一个组件，5 分钟内完成。" />
+          <SectionHead overline="10 — 立即开始" title="即刻启程" caption="从一条命令到第一个组件，5 分钟内完成。" />
           <Paper sx={{ mt: 2, p: 2.5, borderRadius: '20px', bgcolor: 'primary.main', color: 'primary.contrastText', position: 'relative', overflow: 'hidden' }}>
             <Box sx={{ position: 'absolute', width: 180, height: 180, right: -40, top: -40, borderRadius: '50%', background: 'radial-gradient(circle, rgba(217,119,87,0.22) 0%, transparent 70%)' }} />
             <Typography sx={{ fontWeight: 700, fontSize: 14, position: 'relative' }}>安装</Typography>

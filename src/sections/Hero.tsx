@@ -24,7 +24,7 @@ function Showcase() {
     <Paper
       elevation={0}
       sx={{
-        p: 3,
+        p: compact ? 2.5 : 3.25,
         width: '100%',
         maxWidth: 440,
         borderRadius: '24px',
@@ -34,10 +34,11 @@ function Showcase() {
         boxShadow: '0 24px 64px rgba(15,17,16,0.12), 0 1px 0 rgba(255,255,255,0.6) inset',
         position: 'relative',
         overflow: 'hidden',
+        transition: 'padding 200ms ease',
       }}
     >
       {/* Top rule */}
-      <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 2.5 }}>
+      <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: compact ? 2 : 2.75 }}>
         <Box sx={{ display: 'flex', gap: 1, alignItems: 'center' }}>
           <Box sx={{ width: 8, height: 8, borderRadius: '50%', bgcolor: 'secondary.main', animation: 'pulse 2s infinite' }} />
           <Typography sx={{ fontFamily: '"JetBrains Mono", monospace', fontSize: 11, letterSpacing: '0.08em', color: 'text.secondary' }}>
@@ -47,12 +48,12 @@ function Showcase() {
         <Chip label="v9.6.0" size="small" sx={{ height: 22, fontSize: 11, fontWeight: 600, bgcolor: 'secondary.main', color: '#fff' }} />
       </Box>
 
-      <Stack spacing={2.5}>
+      <Stack spacing={compact ? 1.5 : 2.5}>
         <Stack direction="row" spacing={1}>
-          <Button variant="contained" disableElevation sx={{ bgcolor: 'primary.main', flex: 1 }}>
+          <Button variant="contained" size={compact ? 'small' : 'medium'} disableElevation sx={{ bgcolor: 'primary.main', flex: 1 }}>
             主要操作
           </Button>
-          <Button variant="outlined" sx={{ flex: 1, borderColor: 'divider', color: 'text.primary' }}>
+          <Button variant="outlined" size={compact ? 'small' : 'medium'} sx={{ flex: 1, borderColor: 'divider', color: 'text.primary' }}>
             次要操作
           </Button>
         </Stack>
@@ -165,9 +166,26 @@ export default function Hero() {
               MATERIAL UI · V9.6.0
             </Typography>
           </Box>
-          <Box sx={{ display: { xs: 'none', sm: 'inline-flex' }, alignItems: 'center', gap: 1, px: 1.25, py: 0.4, borderRadius: 999, bgcolor: 'primary.main', color: 'primary.contrastText', fontSize: 11, fontWeight: 600 }}>
+          <Box
+            component="a"
+            href="#whats-new"
+            sx={{
+              display: { xs: 'none', sm: 'inline-flex' },
+              alignItems: 'center',
+              gap: 1,
+              px: 1.25,
+              py: 0.4,
+              borderRadius: 999,
+              bgcolor: 'primary.main',
+              color: 'primary.contrastText',
+              fontSize: 11,
+              fontWeight: 600,
+              textDecoration: 'none',
+              '&:hover': { opacity: 0.9 },
+            }}
+          >
             <Box sx={{ width: 6, height: 6, borderRadius: '50%', bgcolor: '#4ADE80', animation: 'pulse 1.6s infinite' }} />
-            MUI X v9 已发布
+            v9.6.0 上游同步 · 密度与焦点环
             <ArrowOutwardIcon sx={{ fontSize: 12 }} />
           </Box>
         </Box>

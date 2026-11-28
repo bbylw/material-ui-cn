@@ -6,6 +6,14 @@ import { createTheme } from '@mui/material/styles'
 
 const theme = createTheme({
   cssVariables: { colorSchemeSelector: 'class' },
+  focusVisible: {
+    outlineWidth: 2,
+    outlineOffset: 2,
+    outlineColor: 'var(--mui-palette-secondary-main)',
+    insetOverrides: {
+      outlineOffset: -2,
+    },
+  },
   colorSchemes: {
     light: {
       palette: {

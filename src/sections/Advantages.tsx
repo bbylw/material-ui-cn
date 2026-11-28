@@ -68,7 +68,7 @@ export default function Advantages() {
 
       <Container sx={{ maxWidth: 1400, py: { xs: 7, md: 10 } }}>
         <Box sx={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'end', gap: 2, mb: 5 }}>
-          <SectionHead overline="02 — 核心优势" title="为何选择 Material UI" caption="把重复工作交给社区，把创造留给自己。" />
+          <SectionHead overline="03 — 核心优势" title="为何选择 Material UI" caption="把重复工作交给社区，把创造留给自己。" />
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, fontFamily: '"JetBrains Mono", monospace', fontSize: 11, color: 'text.secondary', letterSpacing: '0.08em', mb: 1 }}>
             <Box sx={{ width: 6, height: 6, borderRadius: '50%', bgcolor: 'secondary.main' }} /> 5 REASONS
           </Box>

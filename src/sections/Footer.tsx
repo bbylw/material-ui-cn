@@ -15,6 +15,8 @@ const footerLinks = [
   { label: '博客', href: 'https://mui.com/blog/' },
   { label: '模板商店', href: 'https://mui.com/store/' },
   { label: '设计套件', href: 'https://mui.com/design-kits/' },
+  { label: 'MCP 文档', href: 'https://mui.com/material-ui/getting-started/mcp/' },
+  { label: '发布日志', href: 'https://github.com/mui/material-ui/releases' },
   { label: '英文文档', href: 'https://mui.com/material-ui/getting-started/' },
 ]
 
@@ -75,7 +77,7 @@ export default function Footer() {
         <Divider sx={{ my: 4, borderColor: 'rgba(255,255,255,0.12)' }} />
         <Box sx={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 1, fontFamily: '"JetBrains Mono", monospace', fontSize: 11, opacity: 0.6 }}>
           <Box>React + TypeScript + Vite + Bun · Framer Motion</Box>
-          <Box>WCAG 2.1 · prefers-reduced-motion ✓ · 键盘可达 ✓</Box>
+          <Box>WCAG 2.2 · prefers-reduced-motion ✓ · 键盘可达 ✓</Box>
         </Box>
       </Container>
     </Box>

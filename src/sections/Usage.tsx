@@ -40,7 +40,7 @@ export default function Usage() {
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             sx={{ position: { lg: 'sticky' }, top: { lg: 96 } }}
           >
-            <SectionHead overline="04 — 用法" title="快速上手" caption="安装后直接引入组件，几分钟内渲染你的第一个按钮。下方可实时切换 variant。" />
+            <SectionHead overline="05 — 用法" title="快速上手" caption="安装后直接引入组件，几分钟内渲染你的第一个按钮。下方可实时切换 variant。" />
             <Box sx={{ mt: 2, display: 'flex', gap: 1, alignItems: 'center', fontFamily: '"JetBrains Mono", monospace', fontSize: 11, color: 'text.secondary', letterSpacing: '0.06em' }}>
               <Box sx={{ width: 6, height: 6, borderRadius: '50%', bgcolor: '#22C55E' }} /> LIVE EDITABLE
             </Box>

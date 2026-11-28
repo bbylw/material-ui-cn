@@ -19,6 +19,7 @@ import { motion } from 'framer-motion'
 
 const navItems = [
   { label: '概览', href: '#intro' },
+  { label: '新特性', href: '#whats-new' },
   { label: '安装', href: '#installation' },
   { label: '用法', href: '#usage' },
   { label: '组件', href: '#components' },

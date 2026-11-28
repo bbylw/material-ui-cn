@@ -37,7 +37,7 @@ export default function Installation() {
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           sx={{ position: { lg: 'sticky' }, top: { lg: 96 } }}
         >
-          <SectionHead overline="03 — 安装" title="安装 Material UI" caption="一条命令，零配置启动。支持 Bun 首选，兼容 npm / yarn / pnpm。" />
+          <SectionHead overline="04 — 安装" title="安装 Material UI" caption="一条命令，零配置启动。支持 Bun 首选，兼容 npm / yarn / pnpm。" />
           <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', mt: 2 }}>
             <Box sx={{ px: 1.25, py: 0.5, borderRadius: 999, bgcolor: 'secondary.main', color: '#fff', fontSize: 11, fontWeight: 700, letterSpacing: '0.06em' }}>BUN 首选</Box>
             <Box sx={{ px: 1.25, py: 0.5, borderRadius: 999, border: '1px solid', borderColor: 'divider', fontFamily: '"JetBrains Mono", monospace', fontSize: 11 }}>v9.6.0</Box>
@@ -192,14 +192,14 @@ import '@fontsource/roboto/700.css';`}</Box>
                 适合原型，生产环境不推荐（全量加载）。
                 <br />
                 参考{' '}
-                <Link href="https://github.com/mui/material-ui/tree/master/examples/material-ui-via-cdn" target="_blank">
+                <Link href="https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-via-cdn" target="_blank">
                   CDN 示例
                 </Link>
                 。
               </Typography>
               <Divider sx={{ my: 1.25 }} />
               <Typography sx={{ fontSize: 11, color: 'text.secondary', lineHeight: 1.6 }}>
-                React 18 及以下需固定 <Box component="code" sx={{ fontFamily: '"JetBrains Mono", monospace' }}>react-is</Box> 版本。
+                MUI v9 依赖 <Box component="code" sx={{ fontFamily: '"JetBrains Mono", monospace' }}>react-is@19</Box>；若使用 React 18 及以下，请在 <Box component="code" sx={{ fontFamily: '"JetBrains Mono", monospace' }}>overrides</Box> / <Box component="code" sx={{ fontFamily: '"JetBrains Mono", monospace' }}>resolutions</Box> 中将 <Box component="code" sx={{ fontFamily: '"JetBrains Mono", monospace' }}>react-is</Box> 固定为与 React 一致的版本。
               </Typography>
             </Paper>
           </Box>

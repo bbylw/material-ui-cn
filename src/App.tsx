@@ -1,6 +1,7 @@
 import Header from './sections/Header'
 import Hero from './sections/Hero'
 import Intro from './sections/Intro'
+import WhatsNew from './sections/WhatsNew'
 import Advantages from './sections/Advantages'
 import Installation from './sections/Installation'
 import Usage from './sections/Usage'
@@ -17,6 +18,7 @@ function App() {
       <main>
         <Hero />
         <Intro />
+        <WhatsNew />
         <Advantages />
         <Installation />
         <Usage />

@@ -12,12 +12,14 @@ import { SectionHead } from './Intro'
 import { motion } from 'framer-motion'
 
 const projects = [
-  { name: 'Next.js App Router', desc: '首选 SSR，支持 RSC 与流式渲染。', href: 'https://github.com/mui/material-ui/tree/master/examples/material-ui-nextjs-ts', tag: '推荐', hot: true },
-  { name: 'Next.js Pages Router', desc: '经典 Pages Router，迁移成本低。', href: 'https://github.com/mui/material-ui/tree/master/examples/material-ui-nextjs-pages-router-ts', tag: '稳定' },
-  { name: 'Vite', desc: '轻量 SPA，秒级启动，适合演示与后台。', href: 'https://github.com/mui/material-ui/tree/master/examples/material-ui-vite-ts', tag: '轻量' },
-  { name: 'Remix', desc: '全栈框架，嵌套路由与加载器。', href: 'https://github.com/mui/material-ui/tree/master/examples/material-ui-remix-ts', tag: '全栈' },
-  { name: 'Vite + Tailwind', desc: 'MUI 与 Tailwind 共存最佳实践。', href: 'https://github.com/mui/material-ui/tree/master/examples/material-ui-vite-tailwind-ts', tag: '样式' },
-  { name: 'Express SSR', desc: '服务端渲染，自定义服务器。', href: 'https://github.com/mui/material-ui/tree/master/examples/material-ui-express-ssr', tag: 'SSR' },
+  { name: 'Next.js App Router', desc: '首选 SSR，支持 RSC 与流式渲染。', href: 'https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-nextjs-ts', tag: '推荐', hot: true },
+  { name: 'Next.js Pages Router', desc: '经典 Pages Router，迁移成本低。', href: 'https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-nextjs-pages-router-ts', tag: '稳定' },
+  { name: 'Vite', desc: '轻量 SPA，秒级启动，适合演示与后台。', href: 'https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-vite-ts', tag: '轻量' },
+  { name: 'Remix', desc: '全栈框架，嵌套路由与加载器。', href: 'https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-remix-ts', tag: '全栈' },
+  { name: 'Vite + Tailwind', desc: 'MUI 与 Tailwind 共存最佳实践。', href: 'https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-vite-tailwind-ts', tag: '样式' },
+  { name: 'Next.js + Tailwind CSS', desc: 'App Router 与 Tailwind CSS 集成。', href: 'https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-nextjs-tailwind-ts', tag: '样式' },
+  { name: 'React Router', desc: 'React Router v7 官方 TypeScript 集成。', href: 'https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-react-router-ts', tag: '路由' },
+  { name: 'Express SSR', desc: '服务端渲染，自定义服务器。', href: 'https://github.com/mui/material-ui/tree/v9.x/examples/material-ui-express-ssr', tag: 'SSR' },
 ]
 
 const templates = [
@@ -38,9 +40,9 @@ export default function ProjectsAndTemplates() {
         <Box sx={{ position: 'absolute', top: 0, left: 0, right: 0, height: 1, background: 'linear-gradient(90deg, transparent, var(--mui-palette-divider), transparent)' }} />
         <Container sx={{ maxWidth: 1400, py: { xs: 7, md: 10 } }}>
           <Box sx={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'end', gap: 2, mb: 4 }}>
-            <SectionHead overline="06 — 示例项目" title="官方集成示例" caption="零初始配置，直接开写。Bun + Vite 最轻量，Next.js 最全能。" />
+            <SectionHead overline="07 — 示例项目" title="官方集成示例" caption="零初始配置，直接开写。Bun + Vite 最轻量，Next.js 最全能。" />
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 4 }}>
-              <Box sx={{ px: 1, py: 0.4, borderRadius: 999, border: '1px solid', borderColor: 'divider', fontFamily: '"JetBrains Mono", monospace', fontSize: 11 }}>6 OFFICIAL</Box>
+              <Box sx={{ px: 1, py: 0.4, borderRadius: 999, border: '1px solid', borderColor: 'divider', fontFamily: '"JetBrains Mono", monospace', fontSize: 11 }}>8 OFFICIAL</Box>
             </Box>
           </Box>
 
@@ -67,8 +69,8 @@ export default function ProjectsAndTemplates() {
                   gap: 1,
                   gridColumn: {
                     xs: 'span 12',
-                    sm: i === 0 ? 'span 12' : 'span 6',
-                    md: i === 0 ? 'span 5' : i === 1 ? 'span 7' : 'span 4',
+                    sm: 'span 6',
+                    md: i < 2 ? 'span 6' : 'span 4',
                   },
                   position: 'relative',
                   overflow: 'hidden',
@@ -110,7 +112,7 @@ export default function ProjectsAndTemplates() {
 
       <Container id="templates" sx={{ maxWidth: 1400, py: { xs: 7, md: 10 } }}>
         <Box sx={{ display: 'flex', gap: 2, alignItems: 'center', mb: 1 }}>
-          <SectionHead overline="07 — 模板" title="免费模板" caption="浅/深色 + Material 2 / 自定义主题。区块化布局，可按段复用。" />
+          <SectionHead overline="08 — 模板" title="免费模板" caption="浅/深色 + Material 2 / 自定义主题。区块化布局，可按段复用。" />
         </Box>
 
         {/* Editorial 8-grid with varied spans */}

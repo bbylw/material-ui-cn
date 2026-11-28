@@ -69,10 +69,6 @@ Material UI 的核心功能由 [MUI X](https://github.com/mui/mui-x) 扩展，�
 <p>
   <a href="https://goread.io/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">Goread.io</a>
   &nbsp;
-  <a href="https://buzzoid.com/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">Buzzoid</a>
-  &nbsp;
-  <a href="https://twicsy.com/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">Twicsy</a>
-  &nbsp;
   <a href="https://poprey.com/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">Poprey</a>
   &nbsp;
   <a href="https://www.socialwick.com/instagram/followers/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">SocialWick</a>
@@ -80,6 +76,12 @@ Material UI 的核心功能由 [MUI X](https://github.com/mui/mui-x) 扩展，�
   <a href="https://www.follower24.de/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">Follower24</a>
   &nbsp;
   <a href="https://views4you.com/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">Views4You</a>
+  &nbsp;
+  <a href="https://instant-famous.com/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">Instant Famous</a>
+  &nbsp;
+  <a href="https://tokboostly.com/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">TokBoostly</a>
+  &nbsp;
+  <a href="https://www.socialboosting.com/?utm_source=mui.com&utm_medium=referral&utm_content=readme" rel="sponsored" target="_blank">SocialBoosting</a>
   &nbsp;
 </p>
 
@@ -97,7 +99,7 @@ Material UI 的核心功能由 [MUI X](https://github.com/mui/mui-x) 扩展，�
 
 <!-- #target-branch-reference -->
 
-我们的文档提供了[一系列示例项目](https://github.com/mui/material-ui/tree/master/examples)。
+我们的文档提供了[一系列示例项目](https://github.com/mui/material-ui/tree/v9.x/examples)。
 
 ## 高级模板
 
@@ -105,7 +107,7 @@ Material UI 的核心功能由 [MUI X](https://github.com/mui/mui-x) 扩展，�
 
 ## 贡献
 
-阅读[贡献指南](https://github.com/mui/material-ui/blob/master/CONTRIBUTING.md)了解我们的开发流程、如何提出错误修复和改进建议，以及如何构建和测试您的更改。
+阅读[贡献指南](https://github.com/mui/material-ui/blob/v9.x/CONTRIBUTING.md)了解我们的开发流程、如何提出错误修复和改进建议，以及如何构建和测试您的更改。
 
 贡献不仅仅是提交问题和拉取请求！
 除了为代码库做贡献之外，还有许多其他方式可以[支持 Material UI](https://mui.com/material-ui/getting-started/faq/#mui-is-an-awesome-organization-how-can-i-support-it)。
@@ -120,7 +122,7 @@ Material UI 的核心功能由 [MUI X](https://github.com/mui/mui-x) 扩展，�
 
 ## 许可证
 
-本项目根据 [MIT 许可证](https://github.com/mui/material-ui/blob/master/LICENSE)的条款获得许可。
+本项目根据 [MIT 许可证](https://github.com/mui/material-ui/blob/v9.x/LICENSE)的条款获得许可。
 
 ## 安全
 

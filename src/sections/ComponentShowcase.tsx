@@ -71,7 +71,7 @@ export default function ComponentShowcase() {
   return (
     <Container id="components" sx={{ maxWidth: 1400, py: { xs: 7, md: 10 } }}>
       <Box sx={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'end', gap: 2, mb: 1 }}>
-        <SectionHead overline="05 — 组件" title="组件一览 · 所见即所得" caption="90+ 生产级组件，全部支持深浅色、Theming 与 TypeScript。下方可直接交互。" />
+        <SectionHead overline="06 — 组件" title="组件一览 · 所见即所得" caption="90+ 生产级组件，全部支持深浅色、Theming 与 TypeScript。下方可直接交互。" />
         <Box sx={{ mb: 4, display: 'flex', alignItems: 'center', gap: 1, fontFamily: '"JetBrains Mono", monospace', fontSize: 11, color: 'text.secondary' }}>
           <Box sx={{ width: 6, height: 6, borderRadius: '50%', bgcolor: '#22C55E', animation: 'pulse 2s infinite' }} /> INTERACTIVE
         </Box>
