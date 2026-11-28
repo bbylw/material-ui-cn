@@ -28,9 +28,33 @@ const navItems = [
   { label: 'FAQ', href: '#faq' },
 ]
 
-function Logo() {
+function Logo({ onNavigate }: { onNavigate?: () => void }) {
+  const handleScrollTop = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault()
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' })
+    if (window.location.hash) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search)
+    }
+    onNavigate?.()
+  }
+
   return (
-    <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
+    <Box
+      component="a"
+      href="#"
+      aria-label="返回顶部"
+      onClick={handleScrollTop}
+      sx={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: 1.5,
+        textDecoration: 'none',
+        color: 'inherit',
+        cursor: 'pointer',
+        borderRadius: '12px',
+      }}
+    >
       <Box
         sx={{
           width: 36,
@@ -234,7 +258,7 @@ export default function Header() {
 
       <Drawer anchor="right" open={open} onClose={() => setOpen(false)} slotProps={{ paper: { sx: { width: 320, bgcolor: 'background.default' } } }}>
         <Box sx={{ p: 2.5 }}>
-          <Logo />
+          <Logo onNavigate={() => setOpen(false)} />
         </Box>
         <Divider />
         <List sx={{ px: 1 }}>
